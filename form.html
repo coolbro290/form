@@ -1,0 +1,375 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Badar AI - Business Registration</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(to right, #000000 0%, #1a1a2e 50%, #f5f5f5 50%, #f5f5f5 100%),
+                        url('data:image/jpeg;base64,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');
+            background-size: 50% 100%, cover;
+            background-repeat: no-repeat, no-repeat;
+            background-position: left center, left center;
+            min-height: 100vh;
+            display: flex;
+            justify-content: flex-end;
+            align-items: center;
+            padding: 20px;
+        }
+        
+        .form-container {
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+            padding: 40px;
+            max-width: 700px;
+            width: 100%;
+            position: relative;
+            animation: fadeInUp 0.6s ease-out;
+        }
+        
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        
+        .logo {
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            width: 100px;
+            height: 100px;
+            border-radius: 10px;
+        }
+        
+        .business-title {
+            position: absolute;
+            top: 130px;
+            left: 20px;
+            font-size: 2.2em;
+            font-weight: bold;
+            color: #333;
+            margin: 0;
+        }
+        
+        h1 {
+            display: none;
+        }
+        
+        .form-group {
+            margin-bottom: 25px;
+        }
+        
+        label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: #333;
+            font-size: 1.1em;
+        }
+        
+        input[type="text"],
+        input[type="email"],
+        input[type="tel"],
+        input[type="url"],
+        textarea {
+            width: 100%;
+            padding: 15px;
+            border: 2px solid #e1e5e9;
+            border-radius: 8px;
+            font-size: 16px;
+            font-family: inherit;
+            transition: all 0.3s ease;
+            background: white;
+        }
+        
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        input[type="tel"]:focus,
+        input[type="url"]:focus,
+        textarea:focus {
+            outline: none;
+            border-color: #007bff;
+            box-shadow: 0 0 10px rgba(0, 123, 255, 0.2);
+        }
+        
+        textarea {
+            resize: vertical;
+            min-height: 120px;
+        }
+        
+        .textarea-large {
+            min-height: 150px;
+        }
+        
+        .radio-group {
+            margin-top: 10px;
+        }
+        
+        .radio-option {
+            display: inline-flex;
+            align-items: center;
+            margin-right: 30px;
+            margin-bottom: 10px;
+        }
+        
+        .radio-option input[type="radio"] {
+            margin-right: 8px;
+            transform: scale(1.2);
+        }
+        
+        .radio-option label {
+            margin-bottom: 0;
+            font-weight: normal;
+            cursor: pointer;
+        }
+        
+        .submit-btn {
+            background-color: #007bff;
+            color: white;
+            padding: 18px 40px;
+            border: none;
+            border-radius: 8px;
+            font-size: 18px;
+            font-weight: 600;
+            cursor: pointer;
+            width: 100%;
+            transition: all 0.3s ease;
+            margin-top: 20px;
+        }
+        
+        .submit-btn:hover {
+            background-color: #0056b3;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(0, 123, 255, 0.3);
+        }
+        
+        .submit-btn:active {
+            transform: translateY(0);
+        }
+        
+        .required {
+            color: #dc3545;
+        }
+        
+        .optional {
+            color: #6c757d;
+            font-weight: normal;
+            font-size: 0.9em;
+        }
+        
+        .question {
+            font-weight: 600;
+            color: #333;
+            margin-bottom: 15px;
+            line-height: 1.4;
+        }
+        
+        .thank-you {
+            display: none;
+            text-align: center;
+            padding: 60px 20px;
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #007bff;
+            animation: fadeIn 1s ease-out;
+        }
+        
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: scale(1);
+            }
+        }
+        
+        @media (max-width: 768px) {
+            .form-container {
+                padding: 25px;
+                margin: 10px;
+            }
+            
+            .logo {
+                width: 60px;
+                height: 60px;
+                top: 15px;
+                left: 15px;
+            }
+            
+            .business-title {
+                top: 85px;
+                font-size: 1.8em;
+            }
+            
+            .radio-option {
+                display: block;
+                margin-bottom: 15px;
+            }
+            
+            .thank-you {
+                font-size: 2em;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="form-container">
+        <img src="https://raw.githubusercontent.com/coolbro290/coolbro2902.github.io/main/logo.png" alt="Badar AI Logo" class="logo" onload="console.log('Logo loaded successfully')" onerror="console.log('Logo failed to load'); this.alt='Logo not available'; this.style.background='#f0f0f0'; this.style.display='flex'; this.style.alignItems='center'; this.style.justifyContent='center'; this.style.fontSize='10px'; this.style.color='#666';">
+        
+        <div class="business-title">Register Your Business</div>
+        
+        <h1>Register Your Business</h1>
+        
+        <form id="businessForm" action="https://script.google.com/macros/s/AKfycbynLBf3Oexe3nkWea4cHlDsBkBx7hEdAVj3EwskCr4il1zdtK1LJWd9m3fh_4PacQwuew/exec" method="POST" style="margin-top: 180px;">
+            
+            <div class="form-group">
+                <label for="yourName">Your Name <span class="required">*</span></label>
+                <input type="text" id="yourName" name="yourName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="gmail">Gmail <span class="required">*</span></label>
+                <input type="email" id="gmail" name="gmail" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="phoneNumber">Phone Number <span class="required">*</span></label>
+                <input type="tel" id="phoneNumber" name="phoneNumber" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="businessName">Business Name <span class="required">*</span></label>
+                <input type="text" id="businessName" name="businessName" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="businessAddress">Business Address <span class="required">*</span></label>
+                <textarea id="businessAddress" name="businessAddress" placeholder="Enter your complete business address" required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="businessPhone">Business Phone Number <span class="required">*</span></label>
+                <input type="tel" id="businessPhone" name="businessPhone" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="website">Website / Social Media <span class="optional">(optional)</span></label>
+                <input type="url" id="website" name="website" placeholder="https://example.com or social media links">
+            </div>
+            
+            <div class="form-group">
+                <div class="question">Do you confirm that all information you are providing is accurate and belongs to your business? <span class="required">*</span></div>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="accurate_yes" name="accurate_info" value="yes" required>
+                        <label for="accurate_yes">Yes</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="accurate_no" name="accurate_info" value="no" required>
+                        <label for="accurate_no">No</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <div class="question">Do you agree that the AI Calling Bot will only be used for your business's legal and ethical purposes? <span class="required">*</span></div>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="legal_yes" name="legal_ethical" value="yes" required>
+                        <label for="legal_yes">Yes</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="legal_no" name="legal_ethical" value="no" required>
+                        <label for="legal_no">No</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <div class="question">Do you accept the terms and conditions of Badar AI Automations? <span class="required">*</span></div>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="terms_yes" name="terms_conditions" value="yes" required>
+                        <label for="terms_yes">Yes</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="terms_no" name="terms_conditions" value="no" required>
+                        <label for="terms_no">No</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <div class="question">Do you give consent for Badar AI to use your provided script and criteria to train and set up your AI calling bot? <span class="required">*</span></div>
+                <div class="radio-group">
+                    <div class="radio-option">
+                        <input type="radio" id="consent_yes" name="ai_consent" value="yes" required>
+                        <label for="consent_yes">Yes</label>
+                    </div>
+                    <div class="radio-option">
+                        <input type="radio" id="consent_no" name="ai_consent" value="no" required>
+                        <label for="consent_no">No</label>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="form-group">
+                <label for="businessScript">Business Script <span class="required">*</span></label>
+                <textarea id="businessScript" name="businessScript" class="textarea-large" placeholder="Paste your business script here..." required></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="businessCriteria">Business Criteria / Key Instructions for bot <span class="required">*</span></label>
+                <textarea id="businessCriteria" name="businessCriteria" class="textarea-large" placeholder="Enter setup instructions and criteria for your AI calling bot..." required></textarea>
+            </div>
+            
+            <button type="submit" class="submit-btn">Submit Registration</button>
+        </form>
+        
+        <div id="thankYou" class="thank-you">
+            Thank you so much for choosing Badar AI.
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('businessForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            // Hide the form
+            document.querySelector('.form-container form').style.display = 'none';
+            document.querySelector('.logo').style.display = 'none';
+            document.querySelector('.business-title').style.display = 'none';
+            
+            // Show thank you message
+            document.getElementById('thankYou').style.display = 'block';
+            
+            // Actually submit the form after showing thank you message
+            setTimeout(() => {
+                // Create a hidden form to submit the data
+                const formData = new FormData(this);
+                fetch(this.action, {
+                    method: 'POST',
+                    body: formData
+                });
+            }, 1000);
+        });
+    </script>
+</body>
+</html>
